@@ -64,5 +64,4 @@ Ensure you have the latest version of Power BI Desktop installed.
 Open the .pbix file included in the repository root directory.
 The dataset is completely self-contained and pre-loaded into the data model—no external database configurations or API keys are required.
 
-
 <img width="879" height="490" alt="image" src="https://github.com/user-attachments/assets/51457dea-2b39-45c4-ba3e-6c19ca937fac" />
